@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fengjue Huang | Urban Science, Human Mobility &amp; GeoAI — Peking University</title>
+  <meta name="description" content="Personal academic homepage of Fengjue Huang (Peking University Shenzhen Graduate School). Research on human mobility, climate extremes, environmental health disparities, urban resilience, and GeoAI." />
+  <meta property="og:title" content="Fengjue Huang — Urban Science, Human Mobility &amp; GeoAI" />
+  <meta property="og:description" content="Peer-reviewed publications in Nature Cities, Nature Sustainability, National Science Review, npj Natural Hazards, Cities, and open interactive observatories including AeroBorder." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fe6ruar9-pku.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Subtle Animated Spatial Flow-Field Backdrop -->
+  <canvas id="flowCanvas" class="flow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Glass Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Fengjue Huang home">
+        <span class="brand-beacon" aria-hidden="true"><span></span></span>
+        <span class="brand-name">FENGJUE HUANG</span>
+        <span class="brand-pill">PKU · GEOAI</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#observatory">Observatory &amp; Code</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Collaborate</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://scholar.google.com/citations?user=V0kigfMAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2 9l10 6 10-6-10-6z"/><path d="M6 12v5c0 2 3 3.5 6 3.5s6-1.5 6-3.5v-5"/></svg>
+        </a>
+        <a class="icon-btn" href="https://orcid.org/0009-0008-1227-0899" target="_blank" rel="noopener" title="ORCID: 0009-0008-1227-0899" aria-label="ORCID">
+          <span class="orcid-mark">iD</span>
+        </a>
+        <a class="icon-btn" href="https://github.com/Fe6ruAr9-pku" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.5 1.4-4.5-2.5-6-3m12 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+        </a>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle light or dark theme" title="Switch Dark / Light editorial theme">
+          <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="hero-left">
+        <div class="eyebrow-row">
+          <span class="status-dot"></span>
+          <span class="eyebrow">PEKING UNIVERSITY · URBAN SCIENCE, MOBILITY &amp; GEOAI</span>
+        </div>
+
+        <h1 class="hero-title">
+          Fengjue Huang
+          <span class="hero-cn" lang="zh-Hans">黄沣爵</span>
+        </h1>
+
+        <p class="hero-lead">
+          Ph.D. Researcher at the <strong>School of Urban Planning and Design, Peking University Shenzhen Graduate School</strong>. I investigate how climate extremes, transboundary environmental hazards and human mobility interact across static urban and institutional borders—combining atmospheric dispersion physics, causal econometrics and LLM-enabled spatial modeling to build more resilient, equitable cities.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://fe6ruar9-pku.github.io/allergen-mismatch/" target="_blank" rel="noopener">
+            <span class="live-dot-inline"></span>
+            Launch AeroBorder Observatory ↗
+          </a>
+          <a class="btn btn-ghost" href="#publications">Publications (11) ↓</a>
+          <button id="copyEmailHero" class="btn btn-ghost" type="button" data-email="huangfengjue@gmail.com">
+            huangfengjue@gmail.com
+          </button>
+        </div>
+
+        <div class="identity-bar">
+          <a class="id-chip" href="https://scholar.google.com/citations?user=V0kigfMAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+            <span class="id-k">SCHOLAR</span>
+            <span class="id-v">V0kigfMAAAAJ ↗</span>
+          </a>
+          <a class="id-chip" href="https://orcid.org/0009-0008-1227-0899" target="_blank" rel="noopener">
+            <span class="id-k">ORCID</span>
+            <span class="id-v">0009-0008-1227-0899 ↗</span>
+          </a>
+          <a class="id-chip" href="https://github.com/Fe6ruAr9-pku" target="_blank" rel="noopener">
+            <span class="id-k">GITHUB</span>
+            <span class="id-v">@Fe6ruAr9-pku ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Observatory Profile & Live Spotlight Card -->
+      <aside class="hero-right">
+        <div class="glass-card profile-card">
+          <div class="profile-head">
+            <!-- Optional portrait slot: replace .monogram-badge with <img src="assets/portrait.jpg" alt="Fengjue Huang" class="portrait-img" /> -->
+            <div class="monogram-badge" aria-hidden="true">
+              <svg class="orbital-ring" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="29" stroke="url(#gradOrb)" stroke-width="1.4" stroke-dasharray="4 3" />
+                <circle cx="56" cy="18" r="3" fill="#f47280" />
+                <circle cx="10" cy="44" r="2.4" fill="#6ee7b7" />
+                <defs>
+                  <linearGradient id="gradOrb" x1="0" y1="0" x2="64" y2="64">
+                    <stop stop-color="#7cc4fa" />
+                    <stop offset="1" stop-color="#f47280" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span>FH</span>
+            </div>
+            <div>
+              <div class="profile-role">Ph.D. Researcher · Urban Science</div>
+              <div class="profile-affil">School of Urban Planning &amp; Design<br />Peking University Shenzhen Graduate School</div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="kpi-num">11</div>
+              <div class="kpi-lbl">Peer-Reviewed Papers</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-num coral">5</div>
+              <div class="kpi-lbl">Nature / npj / NSR</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-num mint">7</div>
+              <div class="kpi-lbl">Open Tools &amp; Repos</div>
+            </div>
+          </div>
+
+          <div class="spotlight-box">
+            <div class="spotlight-top">
+              <span class="live-badge"><span class="live-dot-inline"></span>LIVE WEB OBSERVATORY</span>
+              <span class="mono-dim">3,108 US COUNTIES</span>
+            </div>
+            <div class="spotlight-title">AeroBorder Observatory</div>
+            <p class="spotlight-desc">
+              Real ERA5 100-m wind-advected pollen plumes, 3,108-county allergy screening atlas &amp; live 7-day Open-Meteo PECM2.0 exposure radar.
+            </p>
+            <div class="spotlight-links">
+              <a href="https://fe6ruar9-pku.github.io/allergen-mismatch/" target="_blank" rel="noopener">Open Interactive Atlas ↗</a>
+              <a href="https://github.com/Fe6ruAr9-pku/allergen-mismatch" target="_blank" rel="noopener">Source Code ↗</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Research Pillars -->
+    <section id="research" class="section reveal">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">01 · SCIENTIFIC AGENDA</div>
+          <h2>Research Themes</h2>
+        </div>
+        <p class="section-sub">Bridging human mobility dynamics, atmospheric &amp; climate hazards, and interpretable GeoAI across scales.</p>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="glass-card pillar-card">
+          <div class="pillar-num">THEME 01</div>
+          <h3>Human Mobility &amp; Disaster Resilience</h3>
+          <p>
+            Quantifying how urban populations move, shelter and recover under extreme urban floods, repeated heavy-rain storms and compound coastal hazards—linking mobility dynamics to cost-effective emergency resource allocation and equitable governance.
+          </p>
+          <div class="tag-row">
+            <span>Nature Sustainability</span>
+            <span>National Science Review</span>
+            <span>npj Natural Hazards</span>
+            <span>Earth's Future</span>
+          </div>
+        </article>
+
+        <article class="glass-card pillar-card">
+          <div class="pillar-num coral">THEME 02</div>
+          <h3>Transboundary Environmental Health &amp; Climate Extremes</h3>
+          <p>
+            Tracing how buoyant bioaerosols, heatwaves and intercity travelers cross static municipal, state and clinical boundaries—exposing unalerted exposure blindspots, acute respiratory burdens and transport carbon inequalities.
+          </p>
+          <div class="tag-row">
+            <span>AeroBorder Atlas</span>
+            <span>Airborne Plumes</span>
+            <span>Heatwave Mobility</span>
+            <span>Health Equity</span>
+          </div>
+        </article>
+
+        <article class="glass-card pillar-card">
+          <div class="pillar-num mint">THEME 03</div>
+          <h3>GeoAI, Physics-Guided Operators &amp; LLM Urban Agents</h3>
+          <p>
+            Developing compact symmetry-constrained dynamical operators and large language model-enabled agent-based frameworks for physically grounded mobility prediction, disaster behavior reconstruction and believable urban planning.
+          </p>
+          <div class="tag-row">
+            <span>Nature Cities</span>
+            <span>Cities</span>
+            <span>TR Part D</span>
+            <span>MoveCast · HABM</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Observatories, Open Software & Working Papers -->
+    <section id="observatory" class="section reveal">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">02 · INTERACTIVE TOOLS &amp; OPEN RESEARCH</div>
+          <h2>Observatories, Open Code &amp; Working Papers</h2>
+        </div>
+        <p class="section-sub">Reproducible scientific software, live data explorers and active manuscripts under peer review.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Flagship Featured Observatory -->
+        <article class="glass-card bento-card bento-featured">
+          <div class="bento-featured-inner">
+            <div class="bento-copy">
+              <div class="badge-row">
+                <span class="live-badge"><span class="live-dot-inline"></span>LIVE INTERACTIVE ATLAS</span>
+                <span class="meta-badge">Working Paper · Under Review</span>
+              </div>
+              <h3>AeroBorder Observatory — Static Borders, Pollen Airsheds &amp; Allergy Screening</h3>
+              <p>
+                Companion dark-observatory web application for <em>"Static borders turn pollen and human flows into US asthma inequities"</em> (Huang, Lyu, Ling, Wei &amp; Yang). Features real ERA5 100-m particle advection with 180° wind-reversal falsification, a searchable 3,108-county clinical screening blueprint across 17 matched Labcorp/Quest territories, a spring travel blindspot simulator, and a live 7-day PECM2.0 vs. US EPA AQI radar powered by Open-Meteo.
+              </p>
+              <div class="mini-metric-strip">
+                <span><strong>83.9%</strong> background pollen &gt;50 km</span>
+                <span><strong>3,108</strong> US county blueprints</span>
+                <span><strong>$0 Net</strong> swap in 12/17 zones</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" href="https://fe6ruar9-pku.github.io/allergen-mismatch/" target="_blank" rel="noopener">Launch Live Observatory ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/allergen-mismatch" target="_blank" rel="noopener">GitHub Repository ↗</a>
+              </div>
+            </div>
+
+            <!-- Lightweight Vector Radar Visual Preview -->
+            <div class="radar-preview" aria-hidden="true">
+              <svg viewBox="0 0 260 190" fill="none">
+                <rect width="260" height="190" rx="10" fill="rgba(5,10,20,0.68)" stroke="rgba(124,196,250,0.22)" />
+                <!-- Grid lines -->
+                <path d="M0 48H260M0 96H260M0 144H260M65 0V190M130 0V190M195 0V190" stroke="rgba(124,196,250,0.08)" stroke-width="1" />
+                <!-- Radar rings -->
+                <circle cx="176" cy="78" r="56" stroke="rgba(244,114,128,0.18)" stroke-dasharray="3 3" />
+                <circle cx="176" cy="78" r="34" stroke="rgba(244,114,128,0.32)" />
+                <circle cx="176" cy="78" r="14" stroke="rgba(244,114,128,0.55)" />
+                <!-- Upwind advection plume curves -->
+                <path d="M44 152 Q 108 136, 176 78" stroke="url(#plumeG)" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M62 162 Q 124 140, 176 78" stroke="url(#plumeG)" stroke-width="1.6" stroke-linecap="round" opacity="0.75" />
+                <path d="M32 134 Q 96 122, 176 78" stroke="url(#plumeG)" stroke-width="1.4" stroke-linecap="round" opacity="0.6" />
+                <!-- Cross-border travel arc -->
+                <path d="M160 162 Q 214 128, 176 78" stroke="#6ee7b7" stroke-width="1.8" stroke-dasharray="4 3" />
+                <!-- Nodes -->
+                <circle cx="44" cy="152" r="3.5" fill="#7cc4fa" />
+                <circle cx="160" cy="162" r="4" fill="#6ee7b7" />
+                <circle cx="176" cy="78" r="5" fill="#ffffff" stroke="#f47280" stroke-width="2.2" />
+                <!-- Telemetry text -->
+                <text x="14" y="22" fill="#7cc4fa" font-family="JetBrains Mono" font-size="8.5" font-weight="600">ERA5 100M · 60 FPS STREAM</text>
+                <text x="14" y="178" fill="#94a7c2" font-family="JetBrains Mono" font-size="8">PECM2.0 vs US EPA AQI · OPEN-METEO</text>
+                <defs>
+                  <linearGradient id="plumeG" x1="36" y1="158" x2="176" y2="78" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#7cc4fa" stop-opacity="0.2" />
+                    <stop offset="0.55" stop-color="#f47280" />
+                    <stop offset="1" stop-color="#ffceb2" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- MoveCast -->
+        <article class="glass-card bento-card">
+          <div class="badge-row">
+            <span class="meta-badge cyan">PyTorch · Physics-Guided AI</span>
+            <span class="meta-badge">Working Paper · Under Review</span>
+          </div>
+          <h3>MoveCast</h3>
+          <p>
+            A 633-parameter symmetry-constrained dynamical operator mapping six universal gridded weather variables onto continuous multi-sector urban mobility trajectories and mass-conserving dynamic evacuation origin–destination flows.
+          </p>
+          <div class="card-actions">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/MoveCast" target="_blank" rel="noopener">GitHub Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Urban Storm Resilience -->
+        <article class="glass-card bento-card">
+          <div class="badge-row">
+            <span class="meta-badge">Causal Inference · Storms</span>
+            <span class="meta-badge">Working Paper · Under Review</span>
+          </div>
+          <h3>Urban Storm Resilience</h3>
+          <p>
+            Companion statistical codebase for <em>"Urban resilience to heavy rain fails to repeat across storms"</em>, implementing simplex synthetic controls, moving-block bootstrap disruption, storm-grouped cross-validation and bipartite empirical Bayes fixed effects.
+          </p>
+          <div class="card-actions">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/urban-storm-resilience" target="_blank" rel="noopener">GitHub Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Heatwaves & Mobility Carbon Inequality -->
+        <article class="glass-card bento-card">
+          <div class="badge-row">
+            <span class="meta-badge coral">Climate &amp; Carbon Equity</span>
+            <span class="meta-badge">Working Paper · Under Review</span>
+          </div>
+          <h3>Heatwaves &amp; Intercity Mobility</h3>
+          <p>
+            Representative econometric and mobility pipeline quantifying carbon inequality in heatwave-coinciding intercity travel across China's urban hierarchy.
+          </p>
+          <div class="card-actions">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/heatwaves-and-human-mobility" target="_blank" rel="noopener">GitHub Code ↗</a>
+          </div>
+        </article>
+
+        <!-- HABM (Cities 2026) -->
+        <article class="glass-card bento-card">
+          <div class="badge-row">
+            <span class="meta-badge mint">LLM Agents · Companion Code</span>
+            <span class="meta-badge">Cities (2026)</span>
+          </div>
+          <h3>HABM — Human-like Agent-Based Modeling</h3>
+          <p>
+            Proof-of-concept LLM-enabled agent-based simulation framework for behaviorally authentic urban transportation and planning policy evaluation across diverse resident profiles.
+          </p>
+          <div class="card-actions">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/BUP" target="_blank" rel="noopener">GitHub Code ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://doi.org/10.1016/j.cities.2026.107243" target="_blank" rel="noopener">Paper DOI ↗</a>
+          </div>
+        </article>
+
+        <!-- D-ABM -->
+        <article class="glass-card bento-card">
+          <div class="badge-row">
+            <span class="meta-badge cyan">Interactive Simulator · Streamlit</span>
+          </div>
+          <h3>D-ABM — Disaster Dynamics Simulator</h3>
+          <p>
+            Interactive agent-based simulator visualizing Warning Response Latency (WRL) and spatial risk-zone flow regimes (Dynamic Inflow vs. Outflow indices) across emergency evacuation scenarios.
+          </p>
+          <div class="card-actions">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/DABM" target="_blank" rel="noopener">GitHub Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Shading -->
+        <article class="glass-card bento-card">
+          <div class="badge-row">
+            <span class="meta-badge mint">GeoAI · Thermal Comfort</span>
+          </div>
+          <h3>Shading — Multi-City Urban Shade Routing</h3>
+          <p>
+            Reproducible geospatial routing pipeline, contracts and test suite evaluating fine-grained pedestrian shade exposure and heat-mitigated urban street networks across multiple cities.
+          </p>
+          <div class="card-actions">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Fe6ruAr9-pku/Shading" target="_blank" rel="noopener">GitHub Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Peer-Reviewed Publications -->
+    <section id="publications" class="section reveal">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">03 · PEER-REVIEWED SCHOLARSHIP (2023–2026)</div>
+          <h2>Publications</h2>
+        </div>
+        <p class="section-sub">
+          Verified via <a href="https://orcid.org/0009-0008-1227-0899" target="_blank" rel="noopener">ORCID</a>, Crossref &amp; <a href="https://scholar.google.com/citations?user=V0kigfMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>. Click <strong>BibTeX</strong> on any entry to copy a clean citation.
+        </p>
+      </div>
+
+      <!-- Filter & Search Bar -->
+      <div class="pub-toolbar">
+        <div class="filter-group" role="tablist" aria-label="Filter publications">
+          <button class="filter-pill active" data-filter="all" type="button">All <span class="cnt" id="cntAll">11</span></button>
+          <button class="filter-pill" data-filter="lead" type="button">First / Solo Author <span class="cnt" id="cntLead">3</span></button>
+          <button class="filter-pill" data-filter="nature" type="button">Nature Portfolio &amp; NSR <span class="cnt" id="cntNature">5</span></button>
+          <button class="filter-pill" data-filter="hazards" type="button">Mobility &amp; Hazards <span class="cnt" id="cntHazards">6</span></button>
+          <button class="filter-pill" data-filter="geoai" type="button">GeoAI &amp; Urban Systems <span class="cnt" id="cntGeoai">6</span></button>
+        </div>
+        <div class="pub-search-wrap">
+          <input id="pubSearch" type="search" placeholder="Filter by title, journal, co-author or year..." aria-label="Search publications" />
+        </div>
+      </div>
+
+      <div id="pubList" class="pub-list" aria-live="polite"></div>
+    </section>
+
+    <!-- Contact & Collaboration -->
+    <section id="contact" class="section reveal">
+      <div class="glass-card contact-card">
+        <div class="contact-left">
+          <div class="eyebrow">04 · ACADEMIC COLLABORATION</div>
+          <h2>Open to Interdisciplinary Research &amp; Exchange</h2>
+          <p>
+            I welcome collaborations across urban science, atmospheric and environmental epidemiology, causal inference, mobility analytics and GeoAI—as well as inquiries regarding our open datasets, codebases and interactive observatories.
+          </p>
+          <div class="contact-address">
+            <span>School of Urban Planning and Design, Peking University Shenzhen Graduate School</span>
+            <span>University Town, Nanshan District, Shenzhen 518055, China</span>
+          </div>
+        </div>
+        <div class="contact-right">
+          <button id="copyEmailFooter" class="btn btn-primary" type="button" data-email="huangfengjue@gmail.com">
+            Copy Email: huangfengjue@gmail.com
+          </button>
+          <div class="contact-links">
+            <a href="https://scholar.google.com/citations?user=V0kigfMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+            <a href="https://orcid.org/0009-0008-1227-0899" target="_blank" rel="noopener">ORCID ↗</a>
+            <a href="https://github.com/Fe6ruAr9-pku" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://fe6ruar9-pku.github.io/allergen-mismatch/" target="_blank" rel="noopener">AeroBorder Atlas ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Fengjue Huang · Peking University Shenzhen Graduate School</span>
+      <span>Built for open, reproducible urban &amp; climate-health science · GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- BibTeX Citation Modal -->
+  <div id="bibModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="bibModalTitle">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-box glass-card">
+      <div class="modal-head">
+        <span id="bibModalTitle" class="modal-title">BibTeX Citation</span>
+        <button class="modal-close" type="button" data-close-modal="true" aria-label="Close">×</button>
+      </div>
+      <pre id="bibCode" class="bib-pre"></pre>
+      <div class="modal-foot">
+        <button id="btnCopyBib" class="btn btn-primary btn-sm" type="button">Copy BibTeX</button>
+        <button class="btn btn-ghost btn-sm" type="button" data-close-modal="true">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
